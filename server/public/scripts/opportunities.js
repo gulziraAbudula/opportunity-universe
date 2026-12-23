@@ -82,4 +82,11 @@ const renderOpportunities = async () => {
     }
 }
 
-renderOpportunities()
+const requestedURL = window.location.pathname
+
+if (requestedURL !== '/') {
+    window.location.href = '/404.html'
+}
+else {
+    renderOpportunities()
+}
