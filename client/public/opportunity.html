@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mission Details</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+
+    <link rel="stylesheet" href="/style.css">
+
+    <script defer src="/scripts/header.js"></script>
+    <script defer src="/scripts/opportunity.js"></script>
+</head>
+
+<body>
+    <header></header>
+
+    <main id="opportunity-content" class="opportunity-info">
+
+        <a href="/" class="back-link">
+            ← Back to all missions
+        </a>
+
+        <div class="image-container">
+            <img id="image" alt="Mission planet">
+        </div>
+
+        <div class="opportunity-details">
+
+            <p id="mission-id" class="eyebrow"></p>
+
+            <h2 id="name"></h2>
+
+            <h3 id="program"></h3>
+
+            <p id="organization"></p>
+
+            <h3>Mission Briefing</h3>
+
+            <p id="description"></p>
+
+            <div class="mission-details-grid">
+
+                <div class="detail-box">
+                    <h4>Mission Category</h4>
+                    <p id="category"></p>
+                </div>
+
+                <div class="detail-box">
+                    <h4>Coordinates</h4>
+                    <p id="location"></p>
+                </div>
+
+                <div class="detail-box">
+                    <h4>Mission Reward</h4>
+                    <p id="reward"></p>
+                </div>
+
+                <div class="detail-box">
+                    <h4>Entry Requirements</h4>
+                    <p id="eligibility"></p>
+                </div>
+
+            </div>
+
+            <a id="applicationUrl"
+               role="button"
+               target="_blank"
+               rel="noopener noreferrer">
+                Launch Mission ↗
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>OpportunityHub — Explore your potential.</p>
+    </footer>
+</body>
+
+</html>
